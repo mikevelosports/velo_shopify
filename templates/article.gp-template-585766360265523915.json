@@ -1,0 +1,56 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_585766362111017757": {
+      "settings": {
+        "checksum": "a541361047ed68072528bed5bcd410c4300ada0fdea91cb3257ddbf24c126bdb_1_1_1_0__1",
+        "ggIebx4-9G7_text": "<span style=\"color:#FFFFFF;\">THE PRESSBOX</span>",
+        "ggZ_8gNVb23_text": "News and Updates",
+        "section_preload": "true"
+      },
+      "type": "gp-section-585766362111017757"
+    },
+    "gp_section_585766362127795035": {
+      "settings": {
+        "checksum": "2fe2d0042f3981e3b51f78182977325499444028ad098089dcaacc8c2679eafb_1_1_1_0__1",
+        "ggQ2oXisnup_placeholder": "Enter your email",
+        "ggbBXDsKWoF_errorMessage": "Can’t send email. Please try again later.",
+        "ggbBXDsKWoF_successMessage": "Thanks for contacting us. We'll get back to you as soon as possible.",
+        "ggmn4Nn69pR_text": "join our mailing list",
+        "ggnp_ErwS4g_text": "<p>Join the VELO Sports mailing list to get the lastest updates on products, training and news from the world of baseball and softball.</p>"
+      },
+      "type": "gp-section-585766362127795035"
+    },
+    "gp_section_585766362245235403": {
+      "settings": {
+        "checksum": "c03b800c4e524047ef80628aa21efac16c5e1b1e2e067b39754581d4418df31b_1_1_1_0__1",
+        "ggGO0M8MEA3_text": "BAT SPEED WON TORONTO THE AMERICAN LEAGUE DIVISION SERIES",
+        "ggOw5i-yGnE_text": "<p>October 10, 2025</p>",
+        "ggPKoe8q2ry_text": "<p>With one of the most powerful and productive hitters in all of Major League Baseball, the Toronto Blue Jays used speed and power to propel themselves to an American League Championship Series birth.</p>",
+        "ggTHIKle87R_label": "READ MORE",
+        "ggiy9N_p2ez_text": "<p>Featured</p>"
+      },
+      "type": "gp-section-585766362245235403"
+    },
+    "gp_section_588975353855214481": {
+      "settings": {
+        "checksum": "482bf36f3c6dab127cf2786aa25e4ae73bbc7cd1f702b952cf85f4caa2e45c8c_1_1_1_0__1"
+      },
+      "type": "gp-section-588975353855214481"
+    }
+  },
+  "order": [
+    "gp_section_585766362111017757",
+    "gp_section_585766362245235403",
+    "gp_section_588975353855214481",
+    "gp_section_585766362127795035"
+  ]
+}

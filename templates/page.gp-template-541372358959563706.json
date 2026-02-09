@@ -1,0 +1,79 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_541372359094240186": {
+      "type": "gp-section-541372359094240186",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "18d6ec1ca5308a0281ccadb5cc330a91d160f17b4d99b0d049744a68ae6baa03_1_1"
+      }
+    },
+    "gp_section_541372359094174650": {
+      "type": "gp-section-541372359094174650",
+      "settings": {
+        "checksum": "d03f7321298bd2bd4ddfc6390ffd2ddc6d8eb9b3507a32b70b4c9110a5a88d3a_1_1"
+      }
+    },
+    "gp_section_541372359093781434": {
+      "type": "gp-section-541372359093781434",
+      "settings": {
+        "checksum": "c47f13dbc15c85f78ce82ea8d5a21656c8eb582b2229b07e9293a5fc294dc01c_1_1"
+      }
+    },
+    "gp_section_541372359094043578": {
+      "type": "gp-section-541372359094043578",
+      "settings": {
+        "checksum": "582f5799bd19493643e43f7aae64e6139abaa3ee193af319a2b5afcd4151c791_1_1"
+      }
+    },
+    "gp_section_541372359093912506": {
+      "type": "gp-section-541372359093912506",
+      "settings": {
+        "checksum": "7d49f0999eaf7ed53b7762cc4fb5146b7c30dba920793f0d4a133fc359817866_1_1"
+      }
+    },
+    "gp_section_541372359093978042": {
+      "type": "gp-section-541372359093978042",
+      "settings": {
+        "checksum": "3d2f307d6ca684e59dd0b2a6d4c6cccb3f80fa61e9d34eea8c474832a1b94bb6_1_1"
+      }
+    },
+    "gp_section_541372359094109114": {
+      "type": "gp-section-541372359094109114",
+      "settings": {
+        "checksum": "ab03444a72253e76c55f0665c6ca2c868870a01564043948f992aad27a80c600_1_1"
+      }
+    },
+    "gp_section_541372359093846970": {
+      "type": "gp-section-541372359093846970",
+      "settings": {
+        "checksum": "68daf8b803f44ffebd01d413eabf3bce3f4dd7812d71af4006edd54fa2f9ae34_1_1"
+      }
+    },
+    "gp_global_section_495295592252048259-1": {
+      "type": "gp-global-section-495295592252048259",
+      "settings": {
+        "section_preload": "false"
+      }
+    }
+  },
+  "order": [
+    "gp_section_541372359094240186",
+    "gp_section_541372359094174650",
+    "gp_section_541372359093781434",
+    "gp_section_541372359094043578",
+    "gp_section_541372359093912506",
+    "gp_section_541372359093978042",
+    "gp_section_541372359094109114",
+    "gp_section_541372359093846970",
+    "gp_global_section_495295592252048259-1"
+  ]
+}

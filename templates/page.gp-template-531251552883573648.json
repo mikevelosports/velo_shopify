@@ -1,0 +1,100 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_global_section_495295592252048259-1": {
+      "type": "gp-global-section-495295592252048259",
+      "settings": {
+        "section_preload": "false"
+      }
+    },
+    "gp_section_531251553437221776": {
+      "type": "gp-section-531251553437221776",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "25e01595711f885a8325232616c51d97ecce6eff18b44e49e39ac681d3b67435_1_1_1_0_"
+      }
+    },
+    "gp_section_531251553806320528": {
+      "type": "gp-section-531251553806320528",
+      "settings": {
+        "checksum": "2943b544879249c19ec38823bb415673b613e6799563b41bdf3bc50a94b9bb49_1_1_1_0_"
+      }
+    },
+    "gp_section_531251555953804176": {
+      "type": "gp-section-531251555953804176",
+      "settings": {
+        "checksum": "5b1ca46ef20a28671675fe7f54f4c1de2cb27dd65b5b520509dd47e15e519961_1_1_1_0_"
+      }
+    },
+    "gp_section_531251559107920784": {
+      "type": "gp-section-531251559107920784",
+      "settings": {
+        "checksum": "c8700e954ac40a0d03e23e50c5bffb79200f7755e8d6c42d21d005c8e06a693d_1_1_1_0_"
+      }
+    },
+    "gp_section_531251740889056353": {
+      "type": "gp-section-531251740889056353",
+      "settings": {
+        "checksum": "aee080cc177e0e74811724643fa1d87f364cf8caa3cfd81f42e7d1e6539a6990_1_1_1_0_"
+      }
+    },
+    "gp_section_531251917385368389": {
+      "type": "gp-section-531251917385368389",
+      "settings": {
+        "checksum": "689b589550264019ddf4d234e1a65540468397d3e020ecb205697e972db7d6b2_1_1_1_0_"
+      }
+    },
+    "gp_section_531252040395916176": {
+      "type": "gp-section-531252040395916176",
+      "settings": {
+        "checksum": "eab7e9c9dcd97625016197787da669e48d7127411419437752a10f12251ebd81_1_1_1_0_"
+      }
+    },
+    "gp_section_562262352007791393": {
+      "type": "gp-section-562262352007791393",
+      "settings": {
+        "checksum": "6d4d8ea763c08e19f586a18b57dc28b13bdeb6ddb709d67bae9c3310e6358281_1_1_1_0_"
+      }
+    },
+    "gp_section_562262540483036040": {
+      "type": "gp-section-562262540483036040",
+      "settings": {
+        "checksum": "31c6cdf78883540511a1967397fdab8f813d029454cbf599c604bfda47b46619_1_1_1_0_"
+      }
+    },
+    "gp_section_562262643142820641": {
+      "type": "gp-section-562262643142820641",
+      "settings": {
+        "checksum": "da8d1f1310cf263cb6e5d63aa8c928e4345937607aba6534c6521b5f8170253b_1_1_1_0_"
+      }
+    },
+    "gp_section_579504159418483505": {
+      "type": "gp-section-579504159418483505",
+      "settings": {
+        "checksum": "2a91016509ecdc417869ab97707d45a86ab0e825416e7ac632bea19fb7b45a0e_1_1_1_0_"
+      }
+    }
+  },
+  "order": [
+    "gp_section_531251553437221776",
+    "gp_section_531251555953804176",
+    "gp_section_579504159418483505",
+    "gp_section_531251559107920784",
+    "gp_section_531251740889056353",
+    "gp_section_531251917385368389",
+    "gp_section_531252040395916176",
+    "gp_section_562262352007791393",
+    "gp_section_562262540483036040",
+    "gp_section_562262643142820641",
+    "gp_section_531251553806320528",
+    "gp_global_section_495295592252048259-1"
+  ]
+}

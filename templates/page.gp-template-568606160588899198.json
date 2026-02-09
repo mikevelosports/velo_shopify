@@ -1,0 +1,37 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_568606196945126380": {
+      "settings": {
+        "checksum": "735cd08125b1cebef032945758f67694be619957a78a02b442466c6db8677b02_1_1_1_0_",
+        "section_preload": "true"
+      },
+      "type": "gp-section-568606196945126380"
+    },
+    "gp_section_568607304425931808": {
+      "settings": {
+        "checksum": "fbb2338d165f10baf3bc75dad8313792535eb2a5f3511ce764439bdbda8b898f_1_1_1_0_"
+      },
+      "type": "gp-section-568607304425931808"
+    },
+    "gp_section_568607653039703072": {
+      "settings": {
+        "checksum": "bab37c569f2a6de8745c0adf392d1bb8d0f03a5a0d1fe0f2ab7254f5261fd6bb_1_1_1_0_"
+      },
+      "type": "gp-section-568607653039703072"
+    }
+  },
+  "order": [
+    "gp_section_568606196945126380",
+    "gp_section_568607653039703072",
+    "gp_section_568607304425931808"
+  ]
+}

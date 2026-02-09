@@ -1,0 +1,100 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_global_section_495295592252048259-1": {
+      "type": "gp-global-section-495295592252048259",
+      "settings": {
+        "section_preload": "false"
+      }
+    },
+    "gp_section_501396840139195322": {
+      "type": "gp-section-501396840139195322",
+      "settings": {
+        "checksum": "616185ebf558a3d7da83e8697a06a4bde662611408fe9ea65959b7cef8972ac7_1_1_1_0__1",
+        "ggYQ8MqyFZt_text": "<p>The PRGR is a multi-sport radar that can measure bat speed with dry swings, as well as exit velocity and measure pitch velocity. The PRGR is a perfect addition&nbsp;to Overspeed training to measure&nbsp;gains. Provides average speed, max speed and swing count throughout the session.</p><p>&nbsp;</p><p>Includes a collapsible tripod for quick and easy set up.</p><p>&nbsp;</p><p><a href=\"https://velosports.com/products/velo-overspeed\"><u>Click here to bundle the PRGR with an overspeed training set and save $!&nbsp;</u></a></p>",
+        "ggX3F_HFppH_text": "<p>Quantity</p>",
+        "gg8ALpcFhCR_label": "Add to cart",
+        "gg8ALpcFhCR_outOfStockLabel": "Out of stock",
+        "gg8ALpcFhCR_unavailableLabel": "Unavailable",
+        "ggjxByBytxd_label": "Buy now",
+        "ggjxByBytxd_outOfStockLabel": "Out of stock",
+        "ggjxByBytxd_unavailableLabel": "Unavailable"
+      }
+    },
+    "gp_section_501396840172749754": {
+      "type": "gp-section-501396840172749754",
+      "settings": {
+        "checksum": "739d46f154b53d756b8c60cb5448163e8c54e67799e9405c7b6aba71e3d9d510_1_1_1_0__1",
+        "ggEz7_DhQNo_text": "<p>Bundle and Save</p>",
+        "ggp4yX4Thq-_text": "<p>The PRGR is great for instant feedback when doing our baseball overspeed training program. Bundle an overspeed training bat system with the PRGR to save $30.&nbsp;</p>",
+        "ggk-uvedCw7_label": "Bundle Now"
+      }
+    },
+    "gp_section_501396840172815290": {
+      "type": "gp-section-501396840172815290",
+      "settings": {
+        "checksum": "4fe14646316a9b4bd4d5cbda3028d9969e13400b115a2b715368cbd9fdd44f5d_1_1_1_0__1",
+        "ggZvAbrosI5_text": "<p>Velo Puck</p>",
+        "ggAjnA1LHrj_text": "<p><span style=\"background-color:rgb(0,0,0);color:rgb(255,255,255);font-size:16px;\">The Velo Puck brings MLB Puck Knob technology to everyone! Feel the same improvement in plane, launch angle, and exit velo that has made the puck increasingly popular in MLB! Fits all bats and intended for in-game use.</span></p>",
+        "ggHx8e6X35-_label": "Learn More"
+      }
+    },
+    "gp_section_501396840206304186": {
+      "type": "gp-section-501396840206304186",
+      "settings": {
+        "checksum": "1621fc97b8dce884ed22a69ae7ef79dca5604111ab59df3b1c2a316cf2c72b8b_1_1_1_0__1",
+        "ggKsW24UPRw_text": "<p>MORE FROM VELO SPORTS</p>"
+      }
+    },
+    "gp_section_509651107601974445": {
+      "type": "gp-section-509651107601974445",
+      "settings": {
+        "checksum": "241abf8de236e306a3884c957aaf477b242efa8ed197aacb079dedc6d9fa7c4d_1_1_1_0__1",
+        "ggjMt2zfBGu_text": "<p>Exceptional Accuracy</p>",
+        "ggSTU75Mgyg_text": "<p>The PRGR has been tested against more expensive launch monitors on the market and is within 1-2% in accuracy. Confidently track bat speed and pitching speed for more efficient training.</p>",
+        "ggi5UOh1lHs_label": "BUY NOW"
+      }
+    },
+    "gp_section_517714171911996579": {
+      "type": "gp-section-517714171911996579",
+      "settings": {
+        "checksum": "8781a34f9fa23183ac2b06e2c80c4046fd19fda553c60860b6b884ec6dd3e96d_1_1_1_0__1",
+        "gg6I_gY-I2K_text": "Quick and Easy Set-Up",
+        "ggfePIrb8ZJ_text": "<p>The PRGR Baseball Radar from VELO Sports includes a compact and collapsible tripod for quick and easy set-up. For best results when OverSpeed Training, place the PRGR 4 feet behind home plate and adjusted to a height that is in-line with your swing path.</p>",
+        "ggUAfHauU4Y_label": "BUY NOW"
+      }
+    },
+    "gp_section_590628407226663882": {
+      "type": "gp-section-590628407226663882",
+      "settings": {
+        "checksum": "612836bc18c369e51a9ba802a9e66ac7d493c4406b644c7eb5b47ae54404aaa3_1_1_1_0__1"
+      }
+    },
+    "gp_section_596734607697642014": {
+      "type": "gp-section-596734607697642014",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "1101a8f98ea1f963e7fbe803984a1807fbe6c9479b1c0a42179213967c96b7d3_1_1_1_0__1"
+      }
+    }
+  },
+  "order": [
+    "gp_section_596734607697642014",
+    "gp_section_501396840139195322",
+    "gp_section_509651107601974445",
+    "gp_section_517714171911996579",
+    "gp_section_501396840172749754",
+    "gp_section_590628407226663882",
+    "gp_section_501396840206304186",
+    "gp_section_501396840172815290",
+    "gp_global_section_495295592252048259-1"
+  ]
+}

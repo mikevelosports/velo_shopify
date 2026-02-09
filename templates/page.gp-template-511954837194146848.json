@@ -1,0 +1,84 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_511956536239588384": {
+      "type": "gp-section-511956536239588384",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "_1_1"
+      }
+    },
+    "gp_section_511960634225591463": {
+      "type": "gp-section-511960634225591463",
+      "settings": {
+        "checksum": "_1_1"
+      }
+    },
+    "gp_section_511956536273142722": {
+      "type": "gp-section-511956536273142722",
+      "settings": {
+        "checksum": "_1_1"
+      }
+    },
+    "gp_section_511954837663908896": {
+      "type": "gp-section-511954837663908896",
+      "settings": {}
+    },
+    "gp_section_511954837865235488": {
+      "type": "gp-section-511954837865235488",
+      "settings": {
+        "checksum": "_1_1"
+      }
+    },
+    "gp_section_511954837814903840": {
+      "type": "gp-section-511954837814903840",
+      "settings": {
+        "checksum": "_1_1"
+      }
+    },
+    "gp_section_511954837798126624": {
+      "type": "gp-section-511954837798126624",
+      "settings": {
+        "checksum": "_1_1"
+      }
+    },
+    "gp_section_511954837882012704": {
+      "type": "gp-section-511954837882012704",
+      "settings": {
+        "checksum": "_1_1"
+      }
+    },
+    "gp_section_511954837865301024": {
+      "type": "gp-section-511954837865301024",
+      "settings": {
+        "checksum": "_1_1"
+      }
+    },
+    "gp_global_section_495295592252048259-1": {
+      "type": "gp-global-section-495295592252048259",
+      "settings": {
+        "section_preload": "false"
+      }
+    }
+  },
+  "order": [
+    "gp_section_511956536239588384",
+    "gp_section_511960634225591463",
+    "gp_section_511956536273142722",
+    "gp_section_511954837663908896",
+    "gp_section_511954837865235488",
+    "gp_section_511954837814903840",
+    "gp_section_511954837798126624",
+    "gp_section_511954837882012704",
+    "gp_section_511954837865301024",
+    "gp_global_section_495295592252048259-1"
+  ]
+}

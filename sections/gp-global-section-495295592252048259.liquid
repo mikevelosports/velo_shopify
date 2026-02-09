@@ -1,0 +1,420 @@
+
+    {% render 'gp-head', 'isThemeSection: true' %}
+    
+    <style {% if section.settings.section_preload == "false" %} class="gps-link gps-style" type="text/disabled-css" {% endif %}>.gps-495295592252048259.gps.gpsil [style*="--as:"]{align-self:var(--as)}.gps-495295592252048259.gps.gpsil [style*="--aspect:"]{aspect-ratio:var(--aspect)}.gps-495295592252048259.gps.gpsil [style*="--bg:"]{background:var(--bg)}.gps-495295592252048259.gps.gpsil [style*="--hvr-bg:"]:hover{background:var(--hvr-bg)}.gps-495295592252048259.gps.gpsil [style*="--bga:"]{background-attachment:var(--bga)}.gps-495295592252048259.gps.gpsil [style*="--bgc:"]{background-color:var(--bgc)}.gps-495295592252048259.gps.gpsil [style*="--bgi:"]{background-image:var(--bgi)}.gps-495295592252048259.gps.gpsil [style*="--hvr-bgi:"]:hover{background-image:var(--hvr-bgi)}.gps-495295592252048259.gps.gpsil [style*="--bgp:"]{background-position:var(--bgp)}.gps-495295592252048259.gps.gpsil [style*="--bgr:"]{background-repeat:var(--bgr)}.gps-495295592252048259.gps.gpsil [style*="--bgs:"]{background-size:var(--bgs)}.gps-495295592252048259.gps.gpsil [style*="--b:"]{border:var(--b)}.gps-495295592252048259.gps.gpsil [style*="--hvr-b:"]:hover{border:var(--hvr-b)}.gps-495295592252048259.gps.gpsil [style*="--bb:"]{border-bottom:var(--bb)}.gps-495295592252048259.gps.gpsil [style*="--bc:"]{border-color:var(--bc)}.gps-495295592252048259.gps.gpsil [style*="--bblr:"]{border-bottom-left-radius:var(--bblr)}.gps-495295592252048259.gps.gpsil [style*="--bbrr:"]{border-bottom-right-radius:var(--bbrr)}.gps-495295592252048259.gps.gpsil [style*="--radius:"]{border-radius:var(--radius)}.gps-495295592252048259.gps.gpsil [style*="--hvr-radius:"]:hover{border-radius:var(--hvr-radius)}.gps-495295592252048259.gps.gpsil [style*="--bs:"]{border-style:var(--bs)}.gps-495295592252048259.gps.gpsil [style*="--bt:"]{border-top:var(--bt)}.gps-495295592252048259.gps.gpsil [style*="--btlr:"]{border-top-left-radius:var(--btlr)}.gps-495295592252048259.gps.gpsil [style*="--btrr:"]{border-top-right-radius:var(--btrr)}.gps-495295592252048259.gps.gpsil [style*="--bw:"]{border-width:var(--bw)}.gps-495295592252048259.gps.gpsil [style*="--shadow:"]{box-shadow:var(--shadow)}.gps-495295592252048259.gps.gpsil [style*="--c:"]{color:var(--c)}.gps-495295592252048259.gps.gpsil [style*="--hvr-c:"]:hover{color:var(--hvr-c)}.gps-495295592252048259.gps.gpsil [style*="--cg:"]{-moz-column-gap:var(--cg);column-gap:var(--cg)}.gps-495295592252048259.gps.gpsil [style*="--ff:"]{font-family:var(--ff)}.gps-495295592252048259.gps.gpsil [style*="--size:"]{font-size:var(--size)}.gps-495295592252048259.gps.gpsil [style*="--weight:"]{font-weight:var(--weight)}.gps-495295592252048259.gps.gpsil [style*="--gtc:"]{grid-template-columns:var(--gtc)}.gps-495295592252048259.gps.gpsil [style*="--h:"]{height:var(--h)}.gps-495295592252048259.gps.gpsil [style*="--jc:"]{justify-content:var(--jc)}.gps-495295592252048259.gps.gpsil [style*="--ls:"]{letter-spacing:var(--ls)}.gps-495295592252048259.gps.gpsil [style*="--lh:"]{line-height:var(--lh)}.gps-495295592252048259.gps.gpsil [style*="--tdt:"]{text-decoration-thickness:var(--tdt)}.gps-495295592252048259.gps.gpsil [style*="--tdl:"]{text-decoration-line:var(--tdl)}.gps-495295592252048259.gps.gpsil [style*="--m:"]{margin:var(--m)}.gps-495295592252048259.gps.gpsil [style*="--mb:"]{margin-bottom:var(--mb)}.gps-495295592252048259.gps.gpsil [style*="--mr:"]{margin-right:var(--mr)}.gps-495295592252048259.gps.gpsil [style*="--objf:"]{-o-object-fit:var(--objf);object-fit:var(--objf)}.gps-495295592252048259.gps.gpsil [style*="--op:"]{opacity:var(--op)}.gps-495295592252048259.gps.gpsil [style*="--o:"]{order:var(--o)}.gps-495295592252048259.gps.gpsil [style*="--pc:"]{place-content:var(--pc)}.gps-495295592252048259.gps.gpsil [style*="--p:"]{padding:var(--p)}.gps-495295592252048259.gps.gpsil [style*="--pb:"]{padding-bottom:var(--pb)}.gps-495295592252048259.gps.gpsil [style*="--pl:"]{padding-left:var(--pl)}.gps-495295592252048259.gps.gpsil [style*="--pr:"]{padding-right:var(--pr)}.gps-495295592252048259.gps.gpsil [style*="--pt:"]{padding-top:var(--pt)}.gps-495295592252048259.gps.gpsil [style*="--ta:"]{text-align:var(--ta)}.gps-495295592252048259.gps.gpsil [style*="--t:"]{transform:var(--t)}.gps-495295592252048259.gps.gpsil [style*="--w:"]{width:var(--w)}.gps-495295592252048259.gps.gpsil [style*="--line-clamp:"]{-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp);display:-webkit-box;overflow:hidden}@media only screen and (max-width:1024px){.gps-495295592252048259.gps.gpsil [style*="--aspect-tablet:"]{aspect-ratio:var(--aspect-tablet)}.gps-495295592252048259.gps.gpsil [style*="--size-tablet:"]{font-size:var(--size-tablet)}.gps-495295592252048259.gps.gpsil [style*="--h-tablet:"]{height:var(--h-tablet)}.gps-495295592252048259.gps.gpsil [style*="--lh-tablet:"]{line-height:var(--lh-tablet)}.gps-495295592252048259.gps.gpsil [style*="--mb-tablet:"]{margin-bottom:var(--mb-tablet)}.gps-495295592252048259.gps.gpsil [style*="--pl-tablet:"]{padding-left:var(--pl-tablet)}.gps-495295592252048259.gps.gpsil [style*="--pr-tablet:"]{padding-right:var(--pr-tablet)}.gps-495295592252048259.gps.gpsil [style*="--w-tablet:"]{width:var(--w-tablet)}.gps-495295592252048259.gps.gpsil [style*="--line-clamp-tablet:"]{-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp-tablet);display:-webkit-box;overflow:hidden}}@media only screen and (max-width:767px){.gps-495295592252048259.gps.gpsil [style*="--aspect-mobile:"]{aspect-ratio:var(--aspect-mobile)}.gps-495295592252048259.gps.gpsil [style*="--cg-mobile:"]{-moz-column-gap:var(--cg-mobile);column-gap:var(--cg-mobile)}.gps-495295592252048259.gps.gpsil [style*="--size-mobile:"]{font-size:var(--size-mobile)}.gps-495295592252048259.gps.gpsil [style*="--gtc-mobile:"]{grid-template-columns:var(--gtc-mobile)}.gps-495295592252048259.gps.gpsil [style*="--h-mobile:"]{height:var(--h-mobile)}.gps-495295592252048259.gps.gpsil [style*="--jc-mobile:"]{justify-content:var(--jc-mobile)}.gps-495295592252048259.gps.gpsil [style*="--lh-mobile:"]{line-height:var(--lh-mobile)}.gps-495295592252048259.gps.gpsil [style*="--mb-mobile:"]{margin-bottom:var(--mb-mobile)}.gps-495295592252048259.gps.gpsil [style*="--pl-mobile:"]{padding-left:var(--pl-mobile)}.gps-495295592252048259.gps.gpsil [style*="--pr-mobile:"]{padding-right:var(--pr-mobile)}.gps-495295592252048259.gps.gpsil [style*="--ta-mobile:"]{text-align:var(--ta-mobile)}.gps-495295592252048259.gps.gpsil [style*="--w-mobile:"]{width:var(--w-mobile)}.gps-495295592252048259.gps.gpsil [style*="--line-clamp-mobile:"]{-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp-mobile);display:-webkit-box;overflow:hidden}}.gps-495295592252048259 .gp-relative{position:relative}.gps-495295592252048259 .gp-z-1{z-index:1}.gps-495295592252048259 .\!gp-m-0{margin:0!important}.gps-495295592252048259 .gp-mx-auto{margin-left:auto;margin-right:auto}.gps-495295592252048259 .gp-mb-0{margin-bottom:0}.gps-495295592252048259 .gp-inline-block{display:inline-block}.gps-495295592252048259 .gp-flex{display:flex}.gps-495295592252048259 .gp-inline-flex{display:inline-flex}.gps-495295592252048259 .gp-grid{display:grid}.gps-495295592252048259 .gp-contents{display:contents}.gps-495295592252048259 .\!gp-hidden{display:none!important}.gps-495295592252048259 .gp-hidden{display:none}.gps-495295592252048259 .gp-h-auto{height:auto}.gps-495295592252048259 .gp-h-full{height:100%}.gps-495295592252048259 .gp-w-full{width:100%}.gps-495295592252048259 .gp-max-w-full{max-width:100%}.gps-495295592252048259 .gp-flex-none{flex:none}.gps-495295592252048259 .gp-shrink-0{flex-shrink:0}.gps-495295592252048259 .gp-grid-rows-\[1fr\]{grid-template-rows:1fr}.gps-495295592252048259 .gp-flex-col{flex-direction:column}.gps-495295592252048259 .gp-items-center{align-items:center}.gps-495295592252048259 .gp-justify-center{justify-content:center}.gps-495295592252048259 .gp-text-center{text-align:center}.gps-495295592252048259 .gp-text-g-text-3{color:var(--g-c-text-3)}.gps-495295592252048259 .gp-no-underline{text-decoration-line:none}.gps-495295592252048259 .gp-transition-colors{transition-duration:.15s;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-495295592252048259 .gp-duration-200{transition-duration:.2s}.gps-495295592252048259 .gp-ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-495295592252048259 .disabled\:gp-btn-disabled:disabled{cursor:default}.gps-495295592252048259 .disabled\:gp-opacity-30:disabled{opacity:.3}.gps-495295592252048259 .gp-group[data-state=loading] .group-data-\[state\=loading\]\:gp-invisible{visibility:hidden}@media (max-width:1024px){.gps-495295592252048259 .tablet\:\!gp-hidden{display:none!important}.gps-495295592252048259 .tablet\:gp-hidden{display:none}.gps-495295592252048259 .tablet\:gp-h-auto{height:auto}.gps-495295592252048259 .tablet\:gp-flex-none{flex:none}}@media (max-width:767px){.gps-495295592252048259 .mobile\:\!gp-hidden{display:none!important}.gps-495295592252048259 .mobile\:gp-hidden{display:none}.gps-495295592252048259 .mobile\:gp-h-auto{height:auto}.gps-495295592252048259 .mobile\:gp-flex-none{flex:none}}.gps-495295592252048259 .\[\&\>svg\]\:\!gp-h-\[var\(--height-desktop\)\]>svg{height:var(--height-desktop)!important}.gps-495295592252048259 .\[\&\>svg\]\:\!gp-w-auto>svg{width:auto!important}@media (max-width:1024px){.gps-495295592252048259 .tablet\:\[\&\>svg\]\:\!gp-h-\[var\(--height-tablet\)\]>svg{height:var(--height-tablet)!important}}@media (max-width:767px){.gps-495295592252048259 .mobile\:\[\&\>svg\]\:\!gp-h-\[var\(--height-mobile\)\]>svg{height:var(--height-mobile)!important}}.gps-495295592252048259 .\[\&_\*\]\:gp-max-w-full *{max-width:100%}</style>
+    <style {% if section.settings.section_preload == "false" %} class="gps-link" type="text/disabled-css" {% endif %}>@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4n.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: normal;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4n.ttf) format('truetype');
+}
+
+
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mQoQDjQSkFtoMM3T6r8E7mF71Q-gOoraIAEj7oUUsj.ttf) format('truetype');
+}
+</style>
+  
+    
+    
+    
+
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+
+    
+        <section
+          class="gp-mx-auto gp-max-w-full [&_*]:gp-max-w-full {% if section.settings.section_preload == "false" %}gps-lazy {% endif %}"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--pl:none;--pl-tablet:none;--pl-mobile:none;--pr:none;--pr-tablet:none;--pr-mobile:none"
+        >
+          
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"#000000","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"g0nltQKGzk"}' data-id="g0nltQKGzk" id="g0nltQKGzk" data-same-height-subgrid-container class="g0nltQKGzk gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--bs:solid;--bw:1px 0px 0px 0px;--bc:#44D62C;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--pt:var(--g-s-2xl);--pb:var(--g-s-xs);--cg:32px;--gtc:minmax(0, 12fr);--w:100%;--w-tablet:100%;--w-mobile:100%;--bgc:#000000;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gCts7w9QT_ gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+
+    
+
+    
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"transparent","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"gqmxt3ciYj"}' data-id="gqmxt3ciYj" id="gqmxt3ciYj" data-same-height-subgrid-container class="gqmxt3ciYj gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-l);--mb-tablet:var(--g-s-l);--pl-tablet:var(--g-s-2xl);--pr-tablet:var(--g-s-2xl);--cg:32px;--gtc:minmax(0, 4fr) minmax(0, 8fr);--gtc-mobile:minmax(0, 12fr);--w:var(--g-ct-w, 1200px);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="g7x2K_gFnI gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gPyT8EkIm6"
+      style="--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-l);--mb-mobile:0px;--ta:center"
+      class="gp-group/image gp-relative force-publish-1767643431441 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gPyT8EkIm6"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <picture style="border-radius:inherit" class="gp-contents">
+      
+      <source media="(max-width: 767px)" data-srcSet="{{ "490514530758034579-cd07aca3-5ae1-4e0a-a75f-429496aba70d.png" | asset_url }}" srcset="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI0NDMiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgICA8ZGVmcz4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJnLTE2MDAtNDQzIj4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjIwJSIgLz4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjUwJSIgLz4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjcwJSIgLz4KICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDwvZGVmcz4KICAgIDxyZWN0IHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjQ0MyIgZmlsbD0icmdiYSg1MSwgNTEsIDUxLCAwKSIgLz4KICAgIDxyZWN0IGlkPSJyIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI0NDMiIGZpbGw9InVybCgjZy0xNjAwLTQ0MykiIC8+CiAgICA8YW5pbWF0ZSB4bGluazpocmVmPSIjciIgYXR0cmlidXRlTmFtZT0ieCIgZnJvbT0iLTE2MDAiIHRvPSIxNjAwIiBkdXI9IjFzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIgIC8+CiAgPC9zdmc+" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "490514530758034579-cd07aca3-5ae1-4e0a-a75f-429496aba70d.png" | asset_url }}" srcset="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI0NDMiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgICA8ZGVmcz4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJnLTE2MDAtNDQzIj4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjIwJSIgLz4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjUwJSIgLz4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjcwJSIgLz4KICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDwvZGVmcz4KICAgIDxyZWN0IHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjQ0MyIgZmlsbD0icmdiYSg1MSwgNTEsIDUxLCAwKSIgLz4KICAgIDxyZWN0IGlkPSJyIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI0NDMiIGZpbGw9InVybCgjZy0xNjAwLTQ0MykiIC8+CiAgICA8YW5pbWF0ZSB4bGluazpocmVmPSIjciIgYXR0cmlidXRlTmFtZT0ieCIgZnJvbT0iLTE2MDAiIHRvPSIxNjAwIiBkdXI9IjFzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIgIC8+CiAgPC9zdmc+" />
+    
+      
+      <img
+        base-src="{{ "490514530758034579-cd07aca3-5ae1-4e0a-a75f-429496aba70d.png" | asset_url }}" quality-type="{}" quality-percent="{}"
+        src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI0NDMiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgICA8ZGVmcz4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJnLTE2MDAtNDQzIj4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjIwJSIgLz4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjUwJSIgLz4KICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSJyZ2JhKDUxLCA1MSwgNTEsIDApIiBvZmZzZXQ9IjcwJSIgLz4KICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDwvZGVmcz4KICAgIDxyZWN0IHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjQ0MyIgZmlsbD0icmdiYSg1MSwgNTEsIDUxLCAwKSIgLz4KICAgIDxyZWN0IGlkPSJyIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI0NDMiIGZpbGw9InVybCgjZy0xNjAwLTQ0MykiIC8+CiAgICA8YW5pbWF0ZSB4bGluazpocmVmPSIjciIgYXR0cmlidXRlTmFtZT0ieCIgZnJvbT0iLTE2MDAiIHRvPSIxNjAwIiBkdXI9IjFzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIgIC8+CiAgPC9zdmc+" data-src="{{ "490514530758034579-cd07aca3-5ae1-4e0a-a75f-429496aba70d.png" | asset_url }}"
+        alt=""
+        width="100%"
+        style="--aspect:auto;--aspect-tablet:auto;--aspect-mobile:auto;--objf:cover;--w-mobile:300px;--h:auto;--h-tablet:auto;--h-mobile:auto"
+        class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+      />
+    
+    </picture>
+  
+      </div>
+    </div>
+  
+    
+
+    
+
+    
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"transparent","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"gKn8C3bisn"}' data-id="gKn8C3bisn" id="gKn8C3bisn" data-same-height-subgrid-container class="gKn8C3bisn gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-l);--mb-mobile:27px;--cg:0px;--cg-mobile:2px;--gtc:minmax(0, 3fr) minmax(0, 3fr) minmax(0, 3fr) minmax(0, 3fr);--gtc-mobile:minmax(0, 3fr) minmax(0, 3fr) minmax(0, 3fr) minmax(0, 3fr);--w:var(--g-ct-w, 1200px);--w-tablet:var(--g-ct-w, 100%);--w-mobile:85%;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start;--jc-mobile:center"
+      class="gHD3iCdVXf gp-relative gp-flex gp-flex-col"
+    >
+      
+    <gp-button
+      gp-data='{"btnLink":{"link":"https://www.instagram.com/thevelosports/","target":"_blank"}}'
+      
+      class="gp-flex gp-flex-col"
+    >
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:0px;--ta:left;--ta-mobile:center" >
+        <style>[data-id="gT-VvVJhbs"].gp-button-base::before, [data-id="gT-VvVJhbs-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    border-style: none;
+  border-width: 1px 1px 1px 1px;
+  
+  
+    border-radius: var(--g-radius-small);
+  
+    }
+  
+      
+  [data-id="gT-VvVJhbs"]:hover::before, [data-id="gT-VvVJhbs-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <a
+          data-id="gT-VvVJhbs" dataId="gT-VvVJhbs" data-state="idle" aria-label
+          
+          href="https://www.instagram.com/thevelosports/" target="_blank"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:8px;--pb:8px;--radius:var(--g-radius-small);--hvr-radius:var(--g-radius-small);--shadow:none;--bgi:;--hvr-bgi:;--hvr-bg:rgba(255, 255, 255, 0);--bg:rgba(255, 255, 255, 0);--hvr-c:#44D62C;--c:var(--g-c-text-3, text-3);--ff:var(--g-font-Open-Sans, 'Open Sans'), var(--g-font-body, body);--weight:400;--size:34px;--size-tablet:32px;--size-mobile:30px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%"
+          class="gT-VvVJhbs gp-text-center gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 "
+        >
+        
+        <div class="gp-inline-flex">
+          
+    <span
+      style="--ff:var(--g-font-Open-Sans, 'Open Sans'), var(--g-font-body, body);--weight:400;--size:34px;--size-tablet:32px;--size-mobile:30px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;word-break:break-word;--mr:8px;--height-desktop:1em;--height-tablet:1em;--height-mobile:1em"
+      class="!gp-m-0 gp-button-icon gp-z-1 gp-inline-flex gp-shrink-0 gp-items-center gp-justify-center group-data-[state=loading]:gp-invisible [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+    >
+      <svg height="20" width="20" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 256 256" fill="currentColor" data-id="493334322181046621">
+              <path fill="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="currentColor" d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z" /></svg>
+    </span>
+  
+          
+        </div>
+        
+        </a>
+      </div>
+      <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+    </gp-button>
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:start;--jc-mobile:center"
+      class="gWNqLe8Uir gp-relative gp-flex gp-flex-col"
+    >
+      
+    <gp-button
+      gp-data='{"btnLink":{"link":"https://www.facebook.com/theVELOSports","target":"_blank"}}'
+      
+      class="gp-flex gp-flex-col"
+    >
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:0px;--ta:left;--ta-mobile:center" >
+        <style>[data-id="gs48oMIsLL"].gp-button-base::before, [data-id="gs48oMIsLL-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    border-style: none;
+  border-width: 1px 1px 1px 1px;
+  
+  
+    border-radius: var(--g-radius-small);
+  
+    }
+  
+      
+  [data-id="gs48oMIsLL"]:hover::before, [data-id="gs48oMIsLL-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <a
+          data-id="gs48oMIsLL" dataId="gs48oMIsLL" data-state="idle" aria-label
+          
+          href="https://www.facebook.com/theVELOSports" target="_blank"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:8px;--pb:8px;--radius:var(--g-radius-small);--hvr-radius:var(--g-radius-small);--shadow:none;--bgi:;--hvr-bgi:;--hvr-bg:rgba(255, 255, 255, 0);--bg:rgba(255, 255, 255, 0);--hvr-c:#44D62C;--c:var(--g-c-text-3, text-3);--ff:var(--g-font-Open-Sans, 'Open Sans'), var(--g-font-body, body);--weight:400;--size:34px;--size-tablet:32px;--size-mobile:30px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%"
+          class="gs48oMIsLL gp-text-center gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 "
+        >
+        
+        <div class="gp-inline-flex">
+          
+    <span
+      style="--ff:var(--g-font-Open-Sans, 'Open Sans'), var(--g-font-body, body);--weight:400;--size:34px;--size-tablet:32px;--size-mobile:30px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;word-break:break-word;--mr:8px;--height-desktop:1em;--height-tablet:1em;--height-mobile:1em"
+      class="!gp-m-0 gp-button-icon gp-z-1 gp-inline-flex gp-shrink-0 gp-items-center gp-justify-center group-data-[state=loading]:gp-invisible [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+    >
+      <svg height="20" width="20" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 256 256" fill="currentColor" data-id="493334323022594397">
+              <path fill="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="currentColor" d="M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm12,191.13V156h20a12,12,0,0,0,0-24H140V112a12,12,0,0,1,12-12h16a12,12,0,0,0,0-24H152a36,36,0,0,0-36,36v20H96a12,12,0,0,0,0,24h20v55.13a84,84,0,1,1,24,0Z" /></svg>
+    </span>
+  
+          
+        </div>
+        
+        </a>
+      </div>
+      <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+    </gp-button>
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:start;--jc-mobile:center"
+      class="gQpclmZTbk gp-relative gp-flex gp-flex-col"
+    >
+      
+    <gp-button
+      gp-data='{"btnLink":{"link":"https://www.tiktok.com/@thevelosports?is_from_webapp=1&sender_device=pc","target":"_blank"}}'
+      
+      class="gp-flex gp-flex-col"
+    >
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:0px;--ta:left;--ta-mobile:center" >
+        <style>[data-id="giTPQvzqpi"].gp-button-base::before, [data-id="giTPQvzqpi-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    border-style: none;
+  border-width: 1px 1px 1px 1px;
+  
+  
+    border-radius: var(--g-radius-small);
+  
+    }
+  
+      
+  [data-id="giTPQvzqpi"]:hover::before, [data-id="giTPQvzqpi-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <a
+          data-id="giTPQvzqpi" dataId="giTPQvzqpi" data-state="idle" aria-label
+          
+          href="https://www.tiktok.com/@thevelosports?is_from_webapp=1&sender_device=pc" target="_blank"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:8px;--pb:8px;--radius:var(--g-radius-small);--hvr-radius:var(--g-radius-small);--shadow:none;--bgi:;--hvr-bgi:;--hvr-bg:rgba(255, 255, 255, 0);--bg:rgba(255, 255, 255, 0);--hvr-c:#44D62C;--c:var(--g-c-text-3, text-3);--ff:var(--g-font-Open-Sans, 'Open Sans'), var(--g-font-body, body);--weight:400;--size:34px;--size-tablet:32px;--size-mobile:30px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%"
+          class="giTPQvzqpi gp-text-center gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 "
+        >
+        
+        <div class="gp-inline-flex">
+          
+    <span
+      style="--ff:var(--g-font-Open-Sans, 'Open Sans'), var(--g-font-body, body);--weight:400;--size:34px;--size-tablet:32px;--size-mobile:30px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;word-break:break-word;--mr:8px;--height-desktop:1em;--height-tablet:1em;--height-mobile:1em"
+      class="!gp-m-0 gp-button-icon gp-z-1 gp-inline-flex gp-shrink-0 gp-items-center gp-justify-center group-data-[state=loading]:gp-invisible [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+    >
+      <svg height="20" width="20" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 256 256" fill="currentColor" data-id="493334322503876957">
+              <path fill="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="currentColor" d="M224,72a48.05,48.05,0,0,1-48-48,8,8,0,0,0-8-8H128a8,8,0,0,0-8,8V156a20,20,0,1,1-28.57-18.08A8,8,0,0,0,96,130.69V88a8,8,0,0,0-9.4-7.88C50.91,86.48,24,119.1,24,156a76,76,0,0,0,152,0V116.29A103.25,103.25,0,0,0,224,128a8,8,0,0,0,8-8V80A8,8,0,0,0,224,72Zm-8,39.64a87.19,87.19,0,0,1-43.33-16.15A8,8,0,0,0,160,102v54a60,60,0,0,1-120,0c0-25.9,16.64-49.13,40-57.6v27.67A36,36,0,1,0,136,156V32h24.5A64.14,64.14,0,0,0,216,87.5Z" /></svg>
+    </span>
+  
+          
+        </div>
+        
+        </a>
+      </div>
+      <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+    </gp-button>
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:start;--jc-mobile:center"
+      class="gB2FCBYwCp gp-relative gp-flex gp-flex-col"
+    >
+      
+    <gp-button
+      gp-data='{"btnLink":{"link":"https://x.com/TheVeloSports?s=20","target":"_blank"}}'
+      
+      class="gp-flex gp-flex-col"
+    >
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:0px;--ta:left;--ta-mobile:center" >
+        <style>[data-id="g0A_oWzlxt"].gp-button-base::before, [data-id="g0A_oWzlxt-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    border-style: none;
+  border-width: 1px 1px 1px 1px;
+  
+  
+    border-radius: var(--g-radius-small);
+  
+    }
+  
+      
+  [data-id="g0A_oWzlxt"]:hover::before, [data-id="g0A_oWzlxt-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <a
+          data-id="g0A_oWzlxt" dataId="g0A_oWzlxt" data-state="idle" aria-label
+          
+          href="https://x.com/TheVeloSports?s=20" target="_blank"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:8px;--pb:8px;--radius:var(--g-radius-small);--hvr-radius:var(--g-radius-small);--shadow:none;--bgi:;--hvr-bgi:;--hvr-bg:rgba(255, 255, 255, 0);--bg:rgba(255, 255, 255, 0);--hvr-c:#44D62C;--c:var(--g-c-text-3, text-3);--ff:var(--g-font-Open-Sans, 'Open Sans'), var(--g-font-body, body);--weight:400;--size:34px;--size-tablet:32px;--size-mobile:30px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%"
+          class="g0A_oWzlxt gp-text-center gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 "
+        >
+        
+        <div class="gp-inline-flex">
+          
+    <span
+      style="--ff:var(--g-font-Open-Sans, 'Open Sans'), var(--g-font-body, body);--weight:400;--size:34px;--size-tablet:32px;--size-mobile:30px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;word-break:break-word;--mr:8px;--height-desktop:1em;--height-tablet:1em;--height-mobile:1em"
+      class="!gp-m-0 gp-button-icon gp-z-1 gp-inline-flex gp-shrink-0 gp-items-center gp-justify-center group-data-[state=loading]:gp-invisible [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+    >
+      <svg height="20" width="20" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 256 256" fill="currentColor" data-id="508817714163155304">
+              <path fill="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="currentColor" d="M214.75,211.71l-62.6-98.38,61.77-67.95a8,8,0,0,0-11.84-10.76L143.24,99.34,102.75,35.71A8,8,0,0,0,96,32H48a8,8,0,0,0-6.75,12.3l62.6,98.37-61.77,68a8,8,0,1,0,11.84,10.76l58.84-64.72,40.49,63.63A8,8,0,0,0,160,224h48a8,8,0,0,0,6.75-12.29ZM164.39,208,62.57,48h29L193.43,208Z" /></svg>
+    </span>
+  
+          
+        </div>
+        
+        </a>
+      </div>
+      <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+    </gp-button>
+  
+    </div>
+
+      
+    </gp-row>
+  
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="g7cAanz30A gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="ghHUETkzL8"
+        class="ghHUETkzL8"
+        style="--ta:left;--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-l);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <h2
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--ta:right;--ta-mobile:center;--ff:var(--g-font-Space-Grotesk, 'Space Grotesk'), var(--g-font-heading, heading);--size:18px;--size-tablet:18px;--size-mobile:16px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--ls:2px;--weight:bold;--c:#FFFFFF;word-break:break-word;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.gghHUETkzL8_text | replace: '$locationOrigin', locationOrigin }}
+        </h2>
+      </div>
+    </div>
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="g7kI1nVtLB"
+        class="g7kI1nVtLB"
+        style="--ta:left;--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-l);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--ta:right;--ta-mobile:center;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Open-Sans, 'Open Sans'), var(--g-font-body, body);--weight:400;--size:16px;--size-tablet:16px;--size-mobile:14px;--lh:150%;--lh-tablet:150%;--lh-mobile:150%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.gg7kI1nVtLB_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+
+      
+    </gp-row>
+  
+  
+    </div>
+
+      
+    </gp-row>
+  
+        </section>
+      
+  
+    
+{% schema %}
+  {
+    "presets": [{ "name": "Coming Soon Footer Sectio" }],
+    "name": "Coming Soon Footer Sectio",
+    "tag": "section",
+    "class": "gps-495295592252048259 gps gpsil",
+    "settings": [{"type":"paragraph","content":"Section design by GemPages. [Click here to start design](https://admin.shopify.com/store/the-velo-sports/apps/gempages-cro/app/shopify/edit?pageType=THEME_SECTION&editorId=495295592252048259)"},{"type":"select","label":"Section Preload","id":"section_preload","options":[{"label":"On","value":"true"},{"label":"Off","value":"false"},{"label":"Off Lazy Script","value":"off_lazy_script"}],"default":"off_lazy_script"},{"type":"text","label":"Checksum","id":"checksum"},{"type":"html","id":"gghHUETkzL8_text","label":"gghHUETkzL8_text","default":"<p>CONTACT</p>"},{"type":"html","id":"gg7kI1nVtLB_text","label":"gg7kI1nVtLB_text","default":"<p><a href=\"mailto:info@velosports.co\">info@velosports.co</a>m</p><p>&nbsp;</p><p>4833 Front St. Unit B&nbsp;</p><p>Box #425<br>Castle Rock, CO 80104</p><p>&nbsp;</p><p>800-261-3796</p>"}],
+    "blocks": [{"type": "@app"}],
+    "locales": {}
+  }
+{% endschema %}

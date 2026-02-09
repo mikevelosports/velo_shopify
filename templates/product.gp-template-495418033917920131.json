@@ -1,0 +1,110 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_global_section_495295592252048259-1": {
+      "type": "gp-global-section-495295592252048259",
+      "settings": {
+        "section_preload": "false"
+      }
+    },
+    "gp_section_495418034068915075": {
+      "type": "gp-section-495418034068915075",
+      "settings": {
+        "checksum": "35bb97a0135c3111c2abad07e022aa8bed24f8d983bd706d11d403273300963c_1_1_1_0__1",
+        "ggEz7_DhQNo_text": "<p>Online Training Program Included</p>",
+        "ggp4yX4Thq-_text": "<p>Our easy-to-follow training videos take about 10 minutes, 3x a week to start increasing your bat speed and exit velo within your first training session. Players see an average of 6% gain in bat speed in the first six weeks of training.&nbsp;<br>&nbsp;</p>",
+        "ggk-uvedCw7_label": "<p>LEARN MORE</p>"
+      }
+    },
+    "gp_section_495418034102469507": {
+      "type": "gp-section-495418034102469507",
+      "settings": {
+        "checksum": "30d90778bc26c5223b9d4c52248a55f6fee9e37d566985f54fe1848c06f95eee_1_1_1_0__1",
+        "ggYQ8MqyFZt_text": "<p><strong>Elite Velo Training</strong><br>&nbsp;</p><p>Take your bat speed training to the next level. OverSpeed training is the future of time tested Overload/underload Training in Baseball. We've optimized the weight of our training bats around the game bat of the player and created the most comprehensive training program on the market.&nbsp;</p><p>&nbsp;</p><p>Patent Pending.</p><p>&nbsp;</p><p>Purchase the set corresponding to your game bat.</p><p>Pro: Drop 3 Bats 32-34\"</p><p>All Star: Drop 5 Bats 29-31\"</p><p>Softball: Drop 8-12 Softball Bats 32-34\"</p><p>Youth: Drop 10 Bats 27-31\", Drop 8 Bats 29-32\"</p>",
+        "ggX3F_HFppH_text": "<p>Quantity</p>",
+        "gg8ALpcFhCR_label": "Add to cart",
+        "gg8ALpcFhCR_outOfStockLabel": "Out of stock",
+        "gg8ALpcFhCR_unavailableLabel": "Unavailable",
+        "ggjxByBytxd_label": "Buy Now",
+        "ggjxByBytxd_outOfStockLabel": "Out of stock",
+        "ggjxByBytxd_unavailableLabel": "Unavailable"
+      }
+    },
+    "gp_section_495418034119246723": {
+      "type": "gp-section-495418034119246723",
+      "settings": {
+        "checksum": "5672f48fd0e4b1d725f8ed0234e59ddc3ed598cac97b18856b3cbae15a293736_1_1_1_0__1",
+        "ggmUcXXaTSZ_text": "<p>How Does Overspeed Training Work?&nbsp;</p>",
+        "ggTTaIDcuup_text": "<p>Your body is capable of swinging a bat faster than your brain allows. By reducing the weight of the bat, we allow your body to swing much faster than normal. In just a few swings, your brain remembers this faster speed and starts to expect it. We then add back weight and see huge gains in bat speed.</p>",
+        "ggz_6XeslvQ_label": "<p>LEARN MORE</p>"
+      }
+    },
+    "gp_section_495418034119312259": {
+      "type": "gp-section-495418034119312259",
+      "settings": {
+        "checksum": "ee3cfe22f121b3e8b5493475f808d193130b65d4dad75fae352f2ecfe607da01_1_1_1_0__1",
+        "ggZvAbrosI5_text": "<p>Velo Puck</p>",
+        "ggAjnA1LHrj_text": "<p><span style=\"background-color:rgb(0,0,0);color:rgb(255,255,255);font-size:16px;\">The Velo Puck brings MLB Puck Knob technology to everyone! Feel the same improvement in plane, launch angle, and exit velo that has made the puck increasingly popular in MLB! Fits all bats and intended for in-game use.</span></p>",
+        "ggHx8e6X35-_label": "Learn More"
+      }
+    },
+    "gp_section_495418034136023939": {
+      "type": "gp-section-495418034136023939",
+      "settings": {
+        "checksum": "88bc5218402dd9b4fc9bf0be5b48081b4a868e28c2ba82abc241feeeddd2a602_1_1_1_0__1",
+        "ggKsW24UPRw_text": "<p>MORE FROM VELO SPORTS</p>"
+      }
+    },
+    "gp_section_570655672459330784": {
+      "type": "gp-section-570655672459330784",
+      "settings": {
+        "checksum": "c00fc722a88d16c59121cd456d8e50b5c1af6463b479ec76af0cc0be412c395e_1_1_1_0__1",
+        "ggVhiw671Lm_text": "THE OFFICIAL TRAINING BAT OF THE CCBL"
+      }
+    },
+    "gp_section_589836813447726021": {
+      "type": "gp-section-589836813447726021",
+      "settings": {
+        "checksum": "ac6e0db85915cedc8a2ed2a401df6f7241687365a4157c46bab3fd4171ba5da1_1_1_1_0__1",
+        "gg1QZnxgIoQ_childItem_0": "<p>BASE BAT</p>",
+        "gg1QZnxgIoQ_childItem_1": "<p>GREEN SLEEVE</p>",
+        "gg1QZnxgIoQ_childItem_2": "<p>FULLY LOADED</p>",
+        "ggNkWSw2LXh_text": "DESIGNED FOR OPTIMUM SPEED",
+        "ggJ_1jJKJm6_text": "<p>The three levels to our overspeed training consist of the base bat, which is 20% lighter than your game bat. Next is the green sleeve, which is 10% lighter than your game bat. Finally is the fully loaded bat with the black sleeve on top of the green, making the full bat 5% heavier than your game bat.</p>"
+      }
+    },
+    "gp_section_590628943543927754": {
+      "type": "gp-section-590628943543927754",
+      "settings": {
+        "checksum": "ed3b51e69a3e78bf6f64a9e4b0e9545e4bce9d2f5db54c8bdfae68b7185286c9_1_1_1_0__1"
+      }
+    },
+    "gp_section_596731199120998942": {
+      "type": "gp-section-596731199120998942",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "e57789db45bc6472395715fad0f23d475658ef2d019848e7f25d05289cffcad0_1_1_1_0__1"
+      }
+    }
+  },
+  "order": [
+    "gp_section_596731199120998942",
+    "gp_section_495418034102469507",
+    "gp_section_570655672459330784",
+    "gp_section_589836813447726021",
+    "gp_section_495418034119246723",
+    "gp_section_495418034068915075",
+    "gp_section_590628943543927754",
+    "gp_section_495418034136023939",
+    "gp_section_495418034119312259",
+    "gp_global_section_495295592252048259-1"
+  ]
+}

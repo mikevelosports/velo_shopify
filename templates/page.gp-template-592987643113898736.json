@@ -1,0 +1,60 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_global_section_495295592252048259-1": {
+      "type": "gp-global-section-495295592252048259",
+      "settings": {
+        "section_preload": "false"
+      }
+    },
+    "gp_section_592987643197850352": {
+      "type": "gp-section-592987643197850352",
+      "settings": {
+        "checksum": "95bb046d273ef0fe502d739786b14cbd1d3a15fb8a0d8775b668ecd1d3223fc4_1_1_1_0__1",
+        "gg8wDgRQVBy_text": "ONLINE TRAINING PROGRAM",
+        "ggXC-zboqOo_text": "<p><span style=\"color:#FFFFFF;font-size:16px;\">Our overspeed and counterweight training protocols are organized into Training Cycles, walking you through the process of gaining maximum bat speed. Each cycle incorporates multiple levels of our progressive training protocols.</span></p>"
+      }
+    },
+    "gp_section_592987643198112496": {
+      "type": "gp-section-592987643198112496",
+      "settings": {
+        "checksum": "73063698cd13af78e13c64abc2220497892d95d22f1b01fe008e38bbb0a842ac_1_1_1_0__1",
+        "ggaHtvHHn_2_displayContent": "15% Off In Cart",
+        "ggpslyconzR_text": "$32.00",
+        "ggpHfqclYzc_displayContent": "15% Off In Cart",
+        "ggNe1hf9s00_displayContent": "15% Off In Cart",
+        "ggW917s57FI_displayContent": "15% Off In Cart"
+      }
+    },
+    "gp_section_592987643198178032": {
+      "type": "gp-section-592987643198178032",
+      "settings": {
+        "checksum": "4f691c49a02562742ad8a3bcec06d10fcb24353031d9858d61fb4c0e3d7eef34_1_1_1_0__1",
+        "gg_0jC7KWfH_text": "SHOP VELO",
+        "ggIGUR7oCOA_text": "DAX KILBY, New York First Round Draft Pick 2025&nbsp;"
+      }
+    },
+    "gp_section_596734784311395308": {
+      "type": "gp-section-596734784311395308",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "c1cdcd746009d60d2570e45cd80c1e54ecf824430e621e78ccaaadf9f00b55e4_1_1_1_0__1"
+      }
+    }
+  },
+  "order": [
+    "gp_section_596734784311395308",
+    "gp_section_592987643198178032",
+    "gp_section_592987643198112496",
+    "gp_section_592987643197850352",
+    "gp_global_section_495295592252048259-1"
+  ]
+}

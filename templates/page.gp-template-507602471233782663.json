@@ -1,0 +1,72 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_507602471451886471": {
+      "type": "gp-section-507602471451886471",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "8b69ff8914456ecb2d59b1c66d3f50db2ed7d3433e780ff260736748676364c2_1_1"
+      }
+    },
+    "gp_section_507602471451952007": {
+      "type": "gp-section-507602471451952007",
+      "settings": {
+        "checksum": "f60b4da1b9fb42bba2f5b465fc820cd8b15f015750391b3c5b8851426592f083_1_1"
+      }
+    },
+    "gp_section_507630147298395015": {
+      "type": "gp-section-507630147298395015",
+      "settings": {
+        "checksum": "6843502a0ce9ed26e397722ef32f0ebf0a5eb28a5143288a4b854f1fcd67a9bd_1_1"
+      }
+    },
+    "gp_section_507602471435109255": {
+      "type": "gp-section-507602471435109255",
+      "settings": {
+        "checksum": "e19a35c5619d4ff0f47f8d9df2383ed067afd2d2d8119a355e85c079fd7fe0af_1_1"
+      }
+    },
+    "gp_section_507605464641438826": {
+      "type": "gp-section-507605464641438826",
+      "settings": {
+        "checksum": "ed836219467773ffb87db2492d6ca2df8caccc0d0538a5fff573cfb0f6d5a46b_1_1"
+      }
+    },
+    "gp_section_514699110473794375": {
+      "type": "gp-section-514699110473794375",
+      "settings": {
+        "checksum": "1ae6976760d9662132b2a23f537feb20119a27ebc9f545a8187b7e3b3d525c70_1_1"
+      }
+    },
+    "gp_section_507883057135486073": {
+      "type": "gp-section-507883057135486073",
+      "settings": {
+        "checksum": "4323c55b4c969dd13884dfef8cdd29722da192943cd83bd1653f1e1574ee6447_1_1"
+      }
+    },
+    "gp_global_section_495295592252048259-1": {
+      "type": "gp-global-section-495295592252048259",
+      "settings": {
+        "section_preload": "false"
+      }
+    }
+  },
+  "order": [
+    "gp_section_507602471451886471",
+    "gp_section_507602471451952007",
+    "gp_section_507630147298395015",
+    "gp_section_507602471435109255",
+    "gp_section_507605464641438826",
+    "gp_section_514699110473794375",
+    "gp_section_507883057135486073",
+    "gp_global_section_495295592252048259-1"
+  ]
+}

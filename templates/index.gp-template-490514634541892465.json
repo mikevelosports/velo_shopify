@@ -1,0 +1,155 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_global_section_495295592252048259-1": {
+      "type": "gp-global-section-495295592252048259",
+      "settings": {
+        "section_preload": "false",
+        "checksum": "",
+        "gghHUETkzL8_text": "<p>CONTACT</p>",
+        "gg7kI1nVtLB_text": "<p><a href=\"mailto:info@velosports.co\">info@velosports.co</a>m</p><p>&nbsp;</p><p>4833 Front St. Unit B&nbsp;</p><p>Box #425<br>Castle Rock, CO 80104</p><p>&nbsp;</p><p>800-261-3796</p>"
+      }
+    },
+    "gp_section_490515362454963347": {
+      "type": "gp-section-490515362454963347",
+      "settings": {
+        "checksum": "a7a515db47a8cfa9e23fcda1f6698c52bd178171ce261d38421ba44a3f5a0940_1_1_1_0__1",
+        "ggmN4ETNP6W_text": "BE THE FIRST TO KNOW",
+        "ggCeLGMsPxL_text": "Drop your email below and be the first to know about all things VELO Sports."
+      }
+    },
+    "gp_section_490515668890813587": {
+      "type": "gp-section-490515668890813587",
+      "settings": {
+        "checksum": "878186f8b2e3324c00c8ade68e14496bf899bd6a8209fb68f023bddad1098a98_1_1_1_0__1",
+        "ggFZTUsd6md_text": "<span style=\"font-size:40px;\">WHAT IS THE VELO PUCK?</span>",
+        "ggbedj8S9KS_text": "<p><i>MLB PUCK KNOB TECH FOR ALL</i></p>",
+        "ggCb8sOONfK_text": "<p><span style=\"color:#FFFFFF;font-size:16px;\">The VELO Puck brings MLB Puck Knob technology to everyone! Feel the same improvement in plane, launch angle, and exit velo that has made the puck increasingly popular in MLB! Fits all bats and intended for in-game use.</span></p>",
+        "ggRMVincbQB_label": "BUY NOW"
+      }
+    },
+    "gp_section_490516145716069523": {
+      "type": "gp-section-490516145716069523",
+      "settings": {
+        "checksum": "b4bcdabf072e9924120376c2158de8b6e1f667d57cf59f58f6837f851215560c_1_1_1_0__1",
+        "gg8wDgRQVBy_text": "<span style=\"font-size:40px;\">WHAT IS VELO OVERLOAD/UNDERLOAD?</span>",
+        "ggoJ48gY4tW_text": "<p><i>ELITE VELO TRAINING</i></p>",
+        "ggXC-zboqOo_text": "<p><span style=\"color:#FFFFFF;font-size:16px;\">Take your bat speed training to the next level with VELO OverSpeed. This training system uses the time tested principles of Overload/underload Training with updated and optimized weights relative to your game bat. We've created the most comprehensive speed training program in baseball.</span></p>",
+        "ggqrJbYLka-_label": "BUY NOW"
+      }
+    },
+    "gp_section_507452373300413546": {
+      "type": "gp-section-507452373300413546",
+      "settings": {
+        "checksum": "c44b12eff6a7135c54cf3954e0ebb5e57b9b59eabd69bb36e130e29b8fd90b84_1_1_1_0__1",
+        "gg7J2mrQ1DJ_text": "OUR PARTNERS"
+      }
+    },
+    "gp_section_593183589537939988": {
+      "type": "gp-section-593183589537939988",
+      "settings": {
+        "checksum": "c3002a829f0640518d5e486131806a3b72a096cc305ec66d8274d492c1b666f3_1_1_1_0__1"
+      }
+    },
+    "gp_section_593183617941767079": {
+      "type": "gp-section-593183617941767079",
+      "settings": {
+        "checksum": "6b1328cea523faed84fab0825c9247577bab9650d1b37ae4e5e28e6458a52b1c_1_1_1_0__1",
+        "ggo2KqdHxdW_viewMoreText": "Show more",
+        "ggo2KqdHxdW_viewLessText": "Show less",
+        "ggfcrNnPlre_text": "Quantity",
+        "ggRZJyTAvu3_label": "ADD TO CART",
+        "ggRZJyTAvu3_outOfStockLabel": "Out of stock",
+        "ggRZJyTAvu3_unavailableLabel": "Unavailable",
+        "ggRZJyTAvu3_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggIFaOhWb4p_label": "Buy it now"
+      }
+    },
+    "gp_section_593693181334258599": {
+      "type": "gp-section-593693181334258599",
+      "settings": {
+        "checksum": "556bf6b699b08051ca7445ae5069d1dfa6e45dd31caecda383456ba799febde3_1_1_1_0__1",
+        "ggAU2JTCCs7_text": "TRAIN FOR ELITE BAT SPEED",
+        "gg1aV2bEEkI_text": "<p>Move Faster. Hit Harder.</p>",
+        "gg0Fj0See2p_label": "Get started"
+      }
+    },
+    "gp_section_595835538888458940": {
+      "type": "gp-section-595835538888458940",
+      "settings": {
+        "checksum": "98bffeac3ce96c9a3c02a07d2c0cd911f86f9aad6310e42c6cecd27895b78dd6_1_1_1_0__1",
+        "gg15YtvVYs1_text": "Built for bat speed",
+        "gghHBXXUx8k_text": "<span style=\"color:#FFFFFF;\">From practice to the plate.</span>",
+        "ggo7em_lv3L_label": "<p>Shop Speed Training</p>",
+        "ggKoYiwrxuJ_label": "<p>Shop VELO Puck</p>"
+      }
+    },
+    "gp_section_596733733168480870": {
+      "type": "gp-section-596733733168480870",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "ca0dea23acb1903f6b6f38082fb5d514d1a54c1a325624f5a93772fc6517d5f0_1_1_1_0__1"
+      }
+    },
+    "gp_section_597899652875944892": {
+      "type": "gp-section-597899652875944892",
+      "settings": {
+        "checksum": "63a3513d673e708daa8ceb852e887bb6d0c1b69fbe8f2d3c8ecd5a011bc2f9e4_1_1_1_0__1",
+        "gg_ELposwWk_text": "The Fastest Growing Speed Training Community",
+        "ggl-MIgDnyB_label": "<p>@ali44newman</p>",
+        "gg4wvTcwQfU_label": "<p>@connectedhitting</p>",
+        "ggFdVJtNd_w_label": "<p>@jaredforestieri</p>"
+      }
+    },
+    "gp_section_597901114255344183": {
+      "type": "gp-section-597901114255344183",
+      "settings": {
+        "checksum": "e321ebb2fdababeb8f02b9e921bddcf6a27859c071f4cffcd9ca907151303023_1_1_1_0__1",
+        "ggS235fqboh_text": "The Fastest Growing Speed Training Community",
+        "ggFQrDNVMuJ_label": "<p><strong>@ali44newman</strong></p>",
+        "ggRnnTL3yAE_label": "<p><strong>@connectedhitting</strong></p>",
+        "gg55duAHyKM_label": "<p><strong>@jaredforestieri</strong></p>"
+      }
+    },
+    "gp_section_600381484125127317": {
+      "type": "gp-section-600381484125127317",
+      "settings": {
+        "checksum": "5956239df74cf6f8b40cc05f1574b33eedaf91bfcf084523dd753fb283de518d_1_1_1_0__1"
+      }
+    },
+    "gp_section_602290353298473746": {
+      "type": "gp-section-602290353298473746",
+      "settings": {
+        "checksum": "cedac9d7bf5c5d8b24822b95e65b167394ae0b336032c2f990ca759d22bb3769_1_1_1_0__1",
+        "gg_g-g8heQJ_text": "Built for bat speed",
+        "ggvpWHFwuaW_text": "<span style=\"color:#FFFFFF;\">From practice to the plate.</span>",
+        "gg5OU-ibVJh_label": "<p>Shop Speed Training</p>",
+        "gg_FYpcnYPM_label": "<p>Shop VELO Puck</p>"
+      }
+    }
+  },
+  "order": [
+    "gp_section_596733733168480870",
+    "gp_section_600381484125127317",
+    "gp_section_593693181334258599",
+    "gp_section_595835538888458940",
+    "gp_section_602290353298473746",
+    "gp_section_490516145716069523",
+    "gp_section_490515668890813587",
+    "gp_section_597899652875944892",
+    "gp_section_597901114255344183",
+    "gp_section_593183617941767079",
+    "gp_section_593183589537939988",
+    "gp_section_490515362454963347",
+    "gp_section_507452373300413546",
+    "gp_global_section_495295592252048259-1"
+  ]
+}

@@ -1,0 +1,43 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_588149968112452185": {
+      "settings": {
+        "checksum": "47b75006fe471f860bf2c93a4b10f4ee4d2cb236d468efbbc17e48d91b7714ce_1_1_1_0__1",
+        "gg3I0tv14J1_text": "<p>Signup for exclusive discounts, product update, training and content!</p>",
+        "gg8Xdbem4ZA_text": "bat speed won toronto the american league division series",
+        "ggCM8_B__G1_text": "<p><span style=\"background-color:transparent;color:#FFFFFF;font-size:12pt;\">Does bat speed matter for the most elite baseball players in the MLB? Just ask Toronto’s Vladimir Guerrero Jr. who in the 2025 regular season sat within the top </span><a href=\"https://baseballsavant.mlb.com/savant-player/vladimir-guerrero-jr-665489?stats=statcast-r-hitting-mlb\"><span style=\"background-color:transparent;color:#FFFFFF;font-size:12pt;\"><u>97% of all hitters with an average bat speed of 76.7 mph</u></span></a><span style=\"background-color:transparent;color:#FFFFFF;font-size:12pt;\">.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:#FFFFFF;font-size:12pt;\">Let’s put that in perspective. For all of Major League Baseball in 2025 the average bat speed for all active players combined was 71.8 mph. Which means that Guerrero Jr. on average was swinging 5.1mph faster than league average. Throughout the 2025 season that bat speed average helped Guerrero Jr. hit for a Major League leading .315 batting average, tying him with New York’s Aaron Judge as the two best overall hitters in the MLB. It also gave him a .501 slugging percentage and while it isn’t the highest slugging percentage of his career he has seen that percentage increase year over year, along with his bat speed, since bat speed numbers started being tracked in 2022 via Baseball Savant.</span></p>",
+        "ggEIPUj9mtJ_text": "<span style=\"color:#FFFFFF;\">JOIN OUR MAILING LIST</span>",
+        "ggGQog1MJE-_text": "<p>october 10, 2025</p>",
+        "ggGbTdF2Jxu_text": "<p>VELO Sports specializes in bat speed training, helping players unlock measurable gains that translate directly to on-field performance. VELO Sports creates innovative tools designed to help hitters at all levels—from Little League to the Big Leagues—unlock more bat speed and power. Our products are simple to implement, proven to deliver results, and loved by players and coaches alike.</p>",
+        "ggHbc3gXaTD_placeholder": "Email address",
+        "ggUmfoqfC5G_text": "<p><span style=\"background-color:transparent;color:#FFFFFF;font-size:12pt;\">When the best players in major league baseball hit for speed and power they record big numbers whether it’s batting average, slugging percentage, RBI’s or home runs and that means when teams need bat support in a big way they can count on players like Guerrero Jr. to deliver in the highest pressure moments. And that’s exactly what he did during the 2025 ALDS. In what can only be described as his most impactful and explosive hit of the year he hit his 26th home run of the season, a grand slam to left field against New York’s Will Warren, that topped out at a </span><a href=\"https://www.youtube.com/watch?v=zE1cOkBmV7U\"><span style=\"background-color:transparent;color:#FFFFFF;font-size:12pt;\"><u>111 mph exit velocity for 415ft in Toronto’s Rogers Center</u></span></a><span style=\"background-color:transparent;color:#FFFFFF;font-size:12pt;\">. The deepest part of the left field wall at Rogers Center sits at 381 ft, so with Guerrero Jr's speed and power he easily cleared the deepest portion by more than 30ft. And it didn't stop there. Vlad would go on to bat </span><a href=\"https://x.com/MLB/status/1976119711655211385\"><span style=\"background-color:transparent;color:#FFFFFF;font-size:12pt;\"><u>.529 in the series versus the Yankees going 9-for-17 with 3 HR's, 9 RBI's and an OPS of 1.609.</u></span></a><span style=\"background-color:transparent;color:#FFFFFF;font-size:12pt;\"> When Toronto needs runs Vlad was there to provide them and propel them to the ALCS.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:#FFFFFF;font-size:12pt;\">So why does bat speed matter? It helps players hit the ball harder and further. When players train bat speed with VELO Overspeed and follow a 6 week VELO training program they see on average a 6 mph bat speed gain. For every +1 mph of bat speed a player gains they see a 1.2 mph Exit Velocity increase. And for every 1.2 mph of Exit Velocity a player gains, players can expect to hit the ball 7 feet further.&nbsp;</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:#FFFFFF;font-size:12pt;\">If a player was struggling to hit home runs, training with VELO Overspeed for 6 weeks could see them gain up to and beyond 42 ft more distance on their deep balls which would easily result in more home runs.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:#FFFFFF;font-size:12pt;\">The bottom line is that when you train for speed you can expect to hit the ball harder for more line drive power and hit the ball further for more home run potential.</span></p>",
+        "ggUtLbM_OUp_text": "<p>Most Popular</p>",
+        "ggcsAw59YN-_label": "Subscribe now",
+        "ggt6kzHnzYC_text": "<span style=\"color:#FFFFFF;\">About VELO Sports</span>",
+        "ggzx6DryZ72_errorMessage": "Can’t send email. Please try again later.",
+        "ggzx6DryZ72_successMessage": "Thanks for contacting us. We'll get back to you as soon as possible."
+      },
+      "type": "gp-section-588149968112452185"
+    },
+    "gp_section_588149968112517721": {
+      "settings": {
+        "checksum": "c8e6cde790243519eaa5632e3333f131eb31d46aa475409febb939326d9b8886_1_1_1_0__1",
+        "section_preload": "true"
+      },
+      "type": "gp-section-588149968112517721"
+    }
+  },
+  "order": [
+    "gp_section_588149968112517721",
+    "gp_section_588149968112452185"
+  ]
+}

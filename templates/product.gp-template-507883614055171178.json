@@ -1,0 +1,85 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_global_section_495295592252048259-1": {
+      "type": "gp-global-section-495295592252048259",
+      "settings": {
+        "section_preload": "false"
+      }
+    },
+    "gp_section_507883614222943338": {
+      "type": "gp-section-507883614222943338",
+      "settings": {
+        "checksum": "6af0f9ae15020b0d114fdab3507f26756dcb05b71f81ec0be4dbd8d19244d6fe_1_1_1_0__1",
+        "ggmUcXXaTSZ_text": "<p>How Does Overspeed Training Work?&nbsp;</p>",
+        "ggTTaIDcuup_text": "<p>Your body is capable of swinging a bat faster than your brain allows. By reducing the weight of the bat, we allow your body to swing much faster than normal. In just a few swings, your brain remembers this faster speed and starts to expect it. We then add back weight and see huge gains in bat speed.</p>",
+        "ggz_6XeslvQ_label": "BUY NOW"
+      }
+    },
+    "gp_section_507883614256563306": {
+      "type": "gp-section-507883614256563306",
+      "settings": {
+        "checksum": "af6afda6778d9f3ffe3fb8be40bb48defc94e77869d3fa395bb000276f4bc2fa_1_1_1_0__1",
+        "ggEz7_DhQNo_text": "The Ultimate Bat Speed Bundle",
+        "ggp4yX4Thq-_text": "<p>The MVP Bundle gives you everything you need to go through our overspeed training protocols and counterweight protocols by using the VELO Overspeed bat and the VELO puck, plus the PRGR radar for instant speed feedback.&nbsp;</p>",
+        "ggk-uvedCw7_label": "BUY NOW"
+      }
+    },
+    "gp_section_507883614273274986": {
+      "type": "gp-section-507883614273274986",
+      "settings": {
+        "checksum": "c2595d9efdd6308436d4dfb2e0062c683bc32c2430180ec12fe9cd320964dad7_1_1_1_0__1",
+        "ggYQ8MqyFZt_text": "<p><strong>THE MVP BUNDLE HAS EVERYTHING YOU NEED FOR OVERSPEED AND COUNTERWEIGHT TRAINING</strong></p><p>&nbsp;</p><p>What's Included:</p><p>- Take your bat speed training to the next level with our overspeed training system. We've optimized the weight of our training bats around the game bat of the player and created the most comprehensive training program on the market.&nbsp;</p><p>- Small green puck that fits on the end of the overspeed bat system so you can do all the counterweight training.</p><p>- PRGR Radar to get immediate feedback and make your training more efficient.&nbsp;</p><p>&nbsp;</p><p>Patent Pending.</p><p>&nbsp;</p><p>Purchase the set corresponding to your game bat.</p><p>Pro: Drop 3 Bats 32-34\"</p><p>All Star: Drop 5 Bats 29-31\"</p><p>Softball: Drop 8-12 Softball Bats 32-34\"</p><p>Youth: <span style=\"background-color:rgb(0,0,0);color:rgb(255,255,255);font-size:16px;\">Drop 10 Bats 27-31\", Drop 8 Bats 29-32\"</span></p>",
+        "ggX3F_HFppH_text": "<p>Quantity</p>",
+        "gg8ALpcFhCR_label": "Add to cart",
+        "gg8ALpcFhCR_outOfStockLabel": "Out of stock",
+        "gg8ALpcFhCR_unavailableLabel": "Unavailable",
+        "ggjxByBytxd_label": "Buy Now",
+        "ggjxByBytxd_outOfStockLabel": "Out of stock",
+        "ggjxByBytxd_unavailableLabel": "Unavailable"
+      }
+    },
+    "gp_section_508774115964879764": {
+      "type": "gp-section-508774115964879764",
+      "settings": {
+        "checksum": "9356987857ebc3b4f10d5f15bc1592a7979597dea872915fbdde69dcbdba6348_1_1_1_0__1",
+        "ggRt3rzuY5E_text": "<p>Online Training Program Included</p>",
+        "ggBkk13ryNs_text": "<p>Our easy-to-follow training videos take about 10 minutes, 3x a week to start increasing your bat speed and exit velo within your first training session. Players see an average of 6% gain in bat speed in the first six weeks of training.&nbsp;<br>&nbsp;</p>",
+        "gg0jVRXEsp9_label": "BUY NOW"
+      }
+    },
+    "gp_section_508775223613457300": {
+      "type": "gp-section-508775223613457300",
+      "settings": {
+        "checksum": "a9947a7fa06b1c392ac633edee79147d5e3edd94fcf69282bad0d5c64113a0f7_1_1_1_0__1",
+        "ggeBlT5qdPb_text": "<p>Exceptional Accuracy</p>",
+        "ggoZ_35DOFo_text": "<p>The PRGR has been tested against more expensive launch monitors on the market and is within 1-2% in accuracy. Confidently track bat speed and pitching speed for more efficient training.</p>",
+        "ggEALDpSRdW_label": "BUY BUNDLE"
+      }
+    },
+    "gp_section_596734262741304294": {
+      "type": "gp-section-596734262741304294",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "1af7531e54541c9ed9b7c065a8bc24d705965a66434c111af5eb447f51d6b00f_1_1_1_0__1"
+      }
+    }
+  },
+  "order": [
+    "gp_section_596734262741304294",
+    "gp_section_507883614273274986",
+    "gp_section_507883614256563306",
+    "gp_section_507883614222943338",
+    "gp_section_508774115964879764",
+    "gp_section_508775223613457300",
+    "gp_global_section_495295592252048259-1"
+  ]
+}
